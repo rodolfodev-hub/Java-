@@ -1,0 +1,26 @@
+public class Main{
+
+String modelo;
+int ano;
+
+Main(String modelo,   int ano){
+    this.modelo=modelo;
+    this.ano=ano;
+}
+
+void mensagem(){
+    
+    System.out.println("Modelo:"+ modelo);
+    System.out.println("Ano:"+  ano);
+    
+}
+	public static void main(String[] args) {
+	    
+	    Main obj = new Main("Fiat",2004);
+	    
+	    obj.mensagem();
+	
+	}
+}
+
+// Aula criação de  objetos e  classes
